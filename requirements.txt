@@ -1,0 +1,9 @@
+pypdf
+openai
+langchain>=0.1.0
+langchain-community
+langchain-cohere
+chromadb
+python-dotenv
+cohere
+streamlit
